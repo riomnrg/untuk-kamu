@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Untuk Kamu ❤️</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            text-align: center;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 350px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        p {
+            font-size: 16px;
+            color: #444;
+        }
+
+        button {
+            background: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #e63950;
+        }
+
+        #pesan {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #ff4d6d;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hai Kamu ❤️</h1>
+    <p>
+        Aku bikin ini khusus buat kamu.<br>
+        Mungkin sederhana, tapi rasanya tulus 😊
+    </p>
+
+    <button onclick="tampilPesan()">Klik Aku 💌</button>
+
+    <div id="pesan"></div>
+</div>
+
+<script>
+    function tampilPesan() {
+        document.getElementById("pesan").innerHTML =
+            "Aku sayang kamu 🤍<br>Terima kasih sudah hadir di hidup aku 🌹";
+    }
+</script>
+
+</body>
+</html>
